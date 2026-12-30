@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+.env
+*.h5
+*.pkl
+models/
+data/
+temp_*
+.pytest_cache/
+.DS_Store
